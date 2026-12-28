@@ -2461,10 +2461,6 @@ html body .ipass-login-form .ipass-points {
     }
 }
 
-#app .fixedBtn {
-    display: none;
-}
-
 .ipass-city-content .ipass-activity-card:first-child>p:not(.ipass-card-provider):not(.ipass-card-note),
 .ipass-city-content .ipass-activity-card:last-child>p:not(.ipass-card-provider):not(.ipass-card-note) {
     line-height: 1.65;
@@ -3092,4 +3088,47 @@ html body .ipass-login-form .ipass-points {
     max-width: none;
     margin: 0;
     flex: none;
+}
+
+.ipass-city-content .ipass-activity-card:nth-child(2) > h3 {
+    font-size: 28px;
+}
+
+.ipass-qa .notice > ol {
+    margin: 0;
+    padding-left: 1.5em;
+}
+
+.ipass-qa .notice .notice-reward-heading {
+    margin: 20px 0 12px;
+    font-size: inherit;
+    font-weight: 600;
+    line-height: inherit;
+}
+
+.ipass-qa .notice .notice-greenpoint-rules {
+    margin: 8px 0 0;
+    padding-left: 1.6em;
+}
+
+.ipass-qa .notice .notice-greenpoint-rules > li {
+    list-style-type: upper-alpha;
+}
+
+@media (max-width: 700px) {
+    .ipass-city-content .ipass-activity-card:nth-child(2) > h3 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 991px) {
+    .footer {
+        padding-bottom: 90px;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+    .topBtn {
+        bottom: 78px;
+    }
 }

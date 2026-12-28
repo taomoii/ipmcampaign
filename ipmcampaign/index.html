@@ -88,7 +88,7 @@
 
     <link rel="stylesheet" type="text/css" href="https://event.kgi.com.tw/news/event/commonResources/css/slick.css" />
     <link href="https://event.kgi.com.tw/news/event/commonResources/css/aos.css" rel="stylesheet">
-    <link rel="stylesheet" href="css/style.css?=v20261203-description5" />
+    <link rel="stylesheet" href="css/style.css?v=20261228-1" />
 
     <script src="https://event.kgi.com.tw/news/event/commonResources/js/vue-v3.js"></script>
     <script src="https://event.kgi.com.tw/news/event/commonResources/js/jquery-v3.4.min.js"></script>
@@ -151,7 +151,7 @@
         });
     </script>
 
-    <link rel="stylesheet" href="css/ipmcampaign.css?=v20261207" />
+    <link rel="stylesheet" href="css/ipmcampaign.css?v=20261228-1" />
 </head>
 
 <body>
@@ -239,7 +239,7 @@
                         <span class="hero-plus" aria-label="加"><span aria-hidden="true"></span></span>
                         <div class="hero-offer"><p class="hero-offer-label hero-offer-label-long"><span>分戶帳綁定</span><span class="hero-condition">+出/入金<span class="hero-mobile-send">再送</span></span></p><div class="hero-offer-value"><span class="hero-send">再<br>送</span><strong class="hero-reward-number"><img class="reward-number" src="images/hero-300.svg" alt="300" width="1668" height="1000"></strong><img src="images/greenpoint.png" alt="一卡通綠點" width="100" height="100"></div><p class="hero-binding">(iPASS MONEY提供)</p></div>
                     </div>
-                    <a class="hero-account-action" href="https://nwww.ipasspay.com.tw/online/partner/auth?partnerCode=KGI" target="_blank" rel="noopener noreferrer">立即開戶<span class="right-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+                    <a class="hero-account-action" id="ip-open-kv" href="https://nwww.ipasspay.com.tw/online/partner/auth?partnerCode=KGI" target="_blank" rel="noopener noreferrer">立即開戶<span class="right-arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" focusable="false"><path d="m9 6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
                 </div>
             </div>
             <div class="ipass-city-content">
@@ -274,7 +274,7 @@
                             <p class="ipass-card-provider">iPASS MONEY提供</p>
                             <h3 class="ipass-points-display"><span><img class="reward-number" src="images/points-300.svg" alt="300" width="1668" height="1000"></span><img src="images/greenpoint.png" alt="一卡通綠點" width="60" height="60"></h3>
                             <p>新開證券戶後，分戶帳綁定iPASS MONEY並出/入金1筆再送300點一卡通綠點</p>
-                            <p class="ipass-card-note">*活動詳情及注意事項詳iPASS MONEY活動網頁說明。</p>
+                            <p class="ipass-card-note">*活動詳情及注意事項詳<a href="https://www.i-pass.com.tw/Preferential/Detail/GM2DKOIVLMPDI64pKcvy" target="_blank" rel="noopener noreferrer" id="ip-info-card">iPASS MONEY活動網頁</a>說明。</p>
                         </section>
                     </div>
                 </div>
@@ -322,7 +322,7 @@
                     <div class="qa-area">
                         <div class="qa-list" :class="{active: qa[0]}">
                             <h4 class="qa-list-tit"><button type="button" :aria-expanded="qa[0]" aria-controls="ipass-answer-1" @click="qa[0] = !qa[0]"><span class="qa-number">Q1</span><span class="qa-question">誰可以參加這個活動？</span><span class="qa-toggle" aria-hidden="true">{{ qa[0] ? '−' : '+' }}</span></button></h4>
-                            <Transition name="fade"><div class="qa-list-content" id="ipass-answer-1" v-show="qa[0]"><p>活動期間內，iPASS MONEY會員，並透過<a href="https://nwww.ipasspay.com.tw/online/partner/auth?partnerCode=KGI" target="_blank" rel="noopener noreferrer">指定連結</a>完成新開立凱基證券之台股及複委託帳戶，並於本活動網頁完成活動登錄者。</p><p>※新戶係指從未於凱基證券開立台股及複委託(美股)帳戶，或銷戶超過12個月再重新完成開戶者，開戶完成日以凱基證券審核完成通知日為準，非申請資料送出日。</p></div></Transition>
+                            <Transition name="fade"><div class="qa-list-content" id="ipass-answer-1" v-show="qa[0]"><p>活動期間內，iPASS MONEY會員，並透過<a href="https://nwww.ipasspay.com.tw/online/partner/auth?partnerCode=KGI" target="_blank" rel="noopener noreferrer" id="ip-open-qa">指定連結</a>完成新開立凱基證券之台股及複委託帳戶，並於本活動網頁完成活動登錄者。</p><p>※新戶係指從未於凱基證券開立台股及複委託(美股)帳戶，或銷戶超過12個月再重新完成開戶者，開戶完成日以凱基證券審核完成通知日為準，非申請資料送出日。</p></div></Transition>
                         </div>
                         <div class="qa-list" :class="{active: qa[1]}">
                             <h4 class="qa-list-tit"><button type="button" :aria-expanded="qa[1]" aria-controls="ipass-answer-2" @click="qa[1] = !qa[1]"><span class="qa-number">Q2</span><span class="qa-question">請問何時可領取【新開凱基證券戶享500點iPASS MONEY一卡通綠點】？</span><span class="qa-toggle" aria-hidden="true">{{ qa[1] ? '−' : '+' }}</span></button></h4>
@@ -334,7 +334,7 @@
                         </div>
                         <div class="qa-list" :class="{active: qa[3]}">
                             <h4 class="qa-list-tit"><button type="button" :aria-expanded="qa[3]" aria-controls="ipass-answer-4" @click="qa[3] = !qa[3]"><span class="qa-number">Q4</span><span class="qa-question">請問如何參加【分戶帳綁定iPASS MONEY+出/入金1筆享300點iPASS MONEY一卡通綠點】的活動？</span><span class="qa-toggle" aria-hidden="true">{{ qa[3] ? '−' : '+' }}</span></button></h4>
-                            <Transition name="fade"><div class="qa-list-content" id="ipass-answer-4" v-show="qa[3]"><p>本活動係由iPASS MONEY提供，活動詳情及注意事項詳iPASS MONEY活動網頁說明。</p></div></Transition>
+                            <Transition name="fade"><div class="qa-list-content" id="ipass-answer-4" v-show="qa[3]"><p>本活動係由iPASS MONEY提供，活動詳情及注意事項詳<a href="https://www.i-pass.com.tw/Preferential/Detail/GM2DKOIVLMPDI64pKcvy" target="_blank" rel="noopener noreferrer" id="ip-info-qa">iPASS MONEY活動網頁</a>說明。</p></div></Transition>
                         </div>
                     </div>
                     <h2 class="tit-type3 text-black text-center margin-top-40 toggleTit" title="注意事項"
@@ -343,32 +343,39 @@
                         <span class="material-symbols-outlined" v-if="!notice">keyboard_arrow_down</span>
                         <span class="material-symbols-outlined" v-else>keyboard_arrow_up</span>
                     </h2>
-                    <ol v-if="notice" class="notice">
-                        <li>活動期間：即日起至2027/6/30。</li>
-                        <li>本活動適用凱基證券台股及複委託(美股)新開戶之本國籍自然人(設籍台灣、澎湖、金門、馬祖，含98員工戶，不含法人及凱基人壽轉介客戶(含凱基人壽員工)，且領獎時須為凱基證券有效帳戶始符合贈獎資格。(新戶係指從未於凱基證券開立台股及複委託(美股)帳戶，或銷戶超過12個月再重新完成開戶者，開戶完成日以凱基證券審核完成通知日為準，非申請資料送出日。)</li>
-                        <li>【新開證券戶享500點iPASS MONEY一卡通綠點】活動採登錄制，客戶須於本活動網頁登錄完成，並同意加入「一卡通綠點計畫」後，方符合活動資格；【台股手續費專屬折扣】毋須登錄，請<a href="https://chatservice.kgi.com.tw/Webhook/?q=特定通路限定優惠" target="_blank" rel="noopener noreferrer" id="ServiceBtn_S03">點擊瞭解詳情</a>；【分戶帳綁定iPASS MONEY+出/入金1筆享300點iPASS MONEY一卡通綠點】係由iPASS MONEY提供，活動詳情及注意事項詳iPASS MONEY活動網頁說明。</li>
-                        <li>本活動不與凱基證券其他開戶優惠活動併用，參加者如不符合本活動資格、違反本活動規定、於活動期間內銷戶未滿12個月後重新再開戶、開戶後又銷戶或違約交割等情形，凱基證券保留取消參加者之活動資格權利。</li>
-                        <li>依中華民國稅法規定，本活動獎項之獲獎者如為中華民國境內居住之個人，每人每年度累積取得之獎金或獎品之價值超過1,000元者，凱基證券將依規定開立扣繳憑單，列單申報主管稽徵機關，併入其所得額中計算綜合所得稅。</li>
-                        <li>參加者之交易行為如有違反證券交易法、期貨交易法、洗錢防制法及臺灣證券交易所股份有限公司、臺灣期貨交易所股份有限公司、中華民國證券商業同業公會、中華民國期貨業商業同業公會、財團法人中華民國證券櫃檯買賣中心等機構之相關規定，本公司有權取消其抽獎或得獎資格，參加者如因違反與凱基證券之合約或其他法令，致證券交易帳戶遭停止使用或註銷者，亦同。</li>
-                        <li>凱基證券保留隨時變更、修訂或補充活動辦法，及獎項內容或暫停、延長、提前終止本活動之權利。相關變更、修訂或補充內容將公告於凱基證券網站，不另行個別通知。</li>
-                        <li>參加本活動留下個人基本資料者，即表示同意凱基證券及一卡通股份有限公司(下稱「一卡通公司」)於法令允許範圍內，蒐集、處理、傳輸及利用其個人資料。上述個人資料僅供凱基證券做為發送贈品、申報稅務資料、活動統計與本活動相關之處理或利用。</li>
-                        <li>【新開證券戶享500點iPASS MONEY一卡通綠點】</li>
-                        <li>凱基證券預計於2027/4/30前及2027/7/30前，分批回饋500點一卡通綠點至符合回饋資格者之iPASS MONEY帳戶中，恕不得要求指定或更換回饋帳戶。凱基證券執行回饋前，您須已加入「一卡通綠點計畫」，方可獲得一卡通綠點。您可 <a href="https://i-pass.co/6wzu6g" target="_blank" rel="noopener noreferrer">點此連結</a> 同意加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP首頁右上角「一卡通綠點」專區 ＞ 登入iPASS MONEY帳戶 ＞ 同意加入一卡通綠點回饋。</li>
-                        <li>若於凱基證券執行回饋時，參加者尚未同意加入「一卡通綠點計畫」、iPASS MONEY帳號失效、iPASS MONEY帳號註銷、依法規或iPASS MONEY約定條款而強制停用，或其他非可歸責凱基證券之情事等，以致回饋點數失敗，視為參加者放棄獲點資格，恕不補發。</li>
-                        <li>回饋查詢方式：可至一卡通iPASS MONEY APP首頁右上角「一卡通綠點」專區 ＞ 登入iPASS MONEY 帳戶 ＞ 點選「點數記錄」 &gt; 點選「獲得記錄」進行查詢。</li>
-                        <li>一卡通綠點使用注意事項：</li>
-                        <li>一卡通綠點（以下簡稱「點數」）悉依iPASS MONEY公告規範使用，如有使用方式及相關問題，請洽iPASS MONEY。</li>
-                        <li>點數之可事後折抵指定交易，包含但不限於近 30 日內以iPASS MONEY乘車碼，或以一卡通記名卡搭乘的大眾運輸交易、以及使用iPASS MONEY繳納之生活繳費交易。可事後折抵之清單以iPASS MONEY系統顯示為準。</li>
-                        <li>點數使用方式係從可事後折抵清單中選取一筆交易做事後折抵，折抵成功之金額視為用戶之儲值款項，並記錄於用戶的iPASS MONEY帳戶，一卡通公司將以 APP 畫面通知用戶完成事後折抵金額之款項。舉例來說，若用戶有一筆使用一卡通記名卡搭乘公車 20 元的交易，最多可以在該筆交易上使用點數 20 點，事後兌換 20 元，兌換成功之 20 元將存入用戶的iPASS MONEY帳戶。又如用戶有一筆使用iPASS MONEY APP繳納水電費 100 元的交易，最多可以在該筆交易上使用點數 100 點，事後兌換 100 元，兌換成功之 100 元將存入用戶的iPASS MONEY帳戶。</li>
-                        <li>點數可事後折抵之清單，將每日更新，每日取得之交易紀錄將於隔日依據點數使用條件進入可事後折抵清單，恕不提供當日完成之交易當日進行折抵。</li>
-                        <li>點數 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。</li>
-                        <li>每筆交易限以點數事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。點數進行事後折抵完成後，不得要求取消。</li>
-                        <li>若已使用點數進行事後折抵之交易，經特約機構允許退款且退款完成後，用戶同意本公司依該退款紀錄將自動由iPASS MONEY帳戶餘額中扣回該筆交易折抵之金額，並將點數退還。</li>
-                        <li>於本活動獲得之點數，可使用期限為得到點數後隔月起算12個月內（如：2027/4/30得到點數，將於2028/4/30過期），過期後點數將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。</li>
-                        <li>用戶完成指定活動，若經一卡通公司或點數合作夥伴認定用戶係以詐欺或和其他不當方式執行或參與該活動，則一卡通公司或點數合作夥伴得自行決定不發放點數，或自用戶之iPASS MONEY帳戶中扣除全部或部分已發放之點數。如因一卡通公司處理錯誤、系統設備故障等原因致點數發放錯誤，則該已發放之點數將會自用戶之iPASS MONEY帳戶扣除。</li>
-                        <li>若用戶使用點數事後折抵後，包含但不限於因用戶係以詐欺或和其他不當方式執行或參與活動或一卡通公司處理錯誤、系統設備故障而須自iPASS MONEY帳戶中扣除點數，致用戶有溢領金額之情形，一卡通公司將依該溢領紀錄自動由iPASS MONEY帳戶餘額中扣回溢領之金額。</li>
-                        <li>使用iPASS MONEY帳戶轉帳(轉出)＋付款(即包含消費、生活繳費及乘車碼)每月限額共計 30 萬元。</li>
-                    </ol>
+                    <div v-if="notice" class="notice">
+                        <ol class="notice-general">
+                            <li>活動期間：即日起至2027/6/30。</li>
+                            <li>本活動適用凱基證券台股及複委託(美股)新開戶之本國籍自然人(設籍台灣、澎湖、金門、馬祖，含98員工戶，不含法人及凱基人壽轉介客戶(含凱基人壽員工)，且領獎時須為凱基證券有效帳戶始符合贈獎資格。(新戶係指從未於凱基證券開立台股及複委託(美股)帳戶，或銷戶超過12個月再重新完成開戶者，開戶完成日以凱基證券審核完成通知日為準，非申請資料送出日。)</li>
+                            <li>【新開證券戶享500點iPASS MONEY一卡通綠點】活動採登錄制，客戶須於本活動網頁登錄完成，並同意加入「一卡通綠點計畫」後，方符合活動資格；【台股手續費專屬折扣】毋須登錄，請<a href="https://chatservice.kgi.com.tw/Webhook/?q=特定通路限定優惠" target="_blank" rel="noopener noreferrer" id="ServiceBtn_S03">點擊瞭解詳情</a>；【分戶帳綁定iPASS MONEY+出/入金1筆享300點iPASS MONEY一卡通綠點】係由iPASS MONEY提供，活動詳情及注意事項詳<a href="https://www.i-pass.com.tw/Preferential/Detail/GM2DKOIVLMPDI64pKcvy" target="_blank" rel="noopener noreferrer" id="ip-info-note">iPASS MONEY活動網頁</a>說明。</li>
+                            <li>本活動不與凱基證券其他開戶優惠活動併用，參加者如不符合本活動資格、違反本活動規定、於活動期間內銷戶未滿12個月後重新再開戶、開戶後又銷戶或違約交割等情形，凱基證券保留取消參加者之活動資格權利。</li>
+                            <li>依中華民國稅法規定，本活動獎項之獲獎者如為中華民國境內居住之個人，每人每年度累積取得之獎金或獎品之價值超過1,000元者，凱基證券將依規定開立扣繳憑單，列單申報主管稽徵機關，併入其所得額中計算綜合所得稅。</li>
+                            <li>參加者之交易行為如有違反證券交易法、期貨交易法、洗錢防制法及臺灣證券交易所股份有限公司、臺灣期貨交易所股份有限公司、中華民國證券商業同業公會、中華民國期貨業商業同業公會、財團法人中華民國證券櫃檯買賣中心等機構之相關規定，本公司有權取消其抽獎或得獎資格，參加者如因違反與凱基證券之合約或其他法令，致證券交易帳戶遭停止使用或註銷者，亦同。</li>
+                            <li>凱基證券保留隨時變更、修訂或補充活動辦法，及獎項內容或暫停、延長、提前終止本活動之權利。相關變更、修訂或補充內容將公告於凱基證券網站，不另行個別通知。</li>
+                            <li>參加本活動留下個人基本資料者，即表示同意凱基證券及一卡通股份有限公司(下稱「一卡通公司」)於法令允許範圍內，蒐集、處理、傳輸及利用其個人資料。上述個人資料僅供凱基證券做為發送贈品、申報稅務資料、活動統計與本活動相關之處理或利用。</li>
+                        </ol>
+                        <h3 class="notice-reward-heading">【新開證券戶享500點iPASS MONEY一卡通綠點】</h3>
+                        <ol class="notice-reward">
+                            <li>凱基證券預計於2027/4/30前及2027/7/30前，分批回饋500點一卡通綠點至符合回饋資格者之iPASS MONEY帳戶中，恕不得要求指定或更換回饋帳戶。凱基證券執行回饋前，您須已加入「一卡通綠點計畫」，方可獲得一卡通綠點。您可 <a href="https://i-pass.co/6wzu6g" target="_blank" rel="noopener noreferrer" id="ip-point">點此連結</a> 同意加入一卡通綠點計畫，或至一卡通 iPASS MONEY APP首頁右上角「一卡通綠點」專區 ＞ 登入iPASS MONEY帳戶 ＞ 同意加入一卡通綠點回饋。</li>
+                            <li>若於凱基證券執行回饋時，參加者尚未同意加入「一卡通綠點計畫」、iPASS MONEY帳號失效、iPASS MONEY帳號註銷、依法規或iPASS MONEY約定條款而強制停用，或其他非可歸責凱基證券之情事等，以致回饋點數失敗，視為參加者放棄獲點資格，恕不補發。</li>
+                            <li>回饋查詢方式：可至一卡通iPASS MONEY APP首頁右上角「一卡通綠點」專區 ＞ 登入iPASS MONEY 帳戶 ＞ 點選「點數記錄」 &gt; 點選「獲得記錄」進行查詢。</li>
+                            <li>一卡通綠點使用注意事項：
+                                <ol class="notice-greenpoint-rules" type="A">
+                                    <li>一卡通綠點（以下簡稱「點數」）悉依iPASS MONEY公告規範使用，如有使用方式及相關問題，請洽iPASS MONEY。</li>
+                                    <li>點數之可事後折抵指定交易，包含但不限於近 30 日內以iPASS MONEY乘車碼，或以一卡通記名卡搭乘的大眾運輸交易、以及使用iPASS MONEY繳納之生活繳費交易。可事後折抵之清單以iPASS MONEY系統顯示為準。</li>
+                                    <li>點數使用方式係從可事後折抵清單中選取一筆交易做事後折抵，折抵成功之金額視為用戶之儲值款項，並記錄於用戶的iPASS MONEY帳戶，一卡通公司將以 APP 畫面通知用戶完成事後折抵金額之款項。舉例來說，若用戶有一筆使用一卡通記名卡搭乘公車 20 元的交易，最多可以在該筆交易上使用點數 20 點，事後兌換 20 元，兌換成功之 20 元將存入用戶的iPASS MONEY帳戶。又如用戶有一筆使用iPASS MONEY APP繳納水電費 100 元的交易，最多可以在該筆交易上使用點數 100 點，事後兌換 100 元，兌換成功之 100 元將存入用戶的iPASS MONEY帳戶。</li>
+                                    <li>點數可事後折抵之清單，將每日更新，每日取得之交易紀錄將於隔日依據點數使用條件進入可事後折抵清單，恕不提供當日完成之交易當日進行折抵。</li>
+                                    <li>點數 1 點之價值等同於新台幣 1 元。可事後折抵之上限為該筆交易之金額。</li>
+                                    <li>每筆交易限以點數事後折抵一次，折抵後便無法使用任何優惠券或點數再次兌換回饋或折抵。點數進行事後折抵完成後，不得要求取消。</li>
+                                    <li>若已使用點數進行事後折抵之交易，經特約機構允許退款且退款完成後，用戶同意本公司依該退款紀錄將自動由iPASS MONEY帳戶餘額中扣回該筆交易折抵之金額，並將點數退還。</li>
+                                    <li>於本活動獲得之點數，可使用期限為得到點數後隔月起算12個月內（如：2027/4/30得到點數，將於2028/4/30過期），過期後點數將自動消滅。若用戶同時擁有不同到期日之點數，系統將優先使用到期日較早之點數。</li>
+                                    <li>用戶完成指定活動，若經一卡通公司或點數合作夥伴認定用戶係以詐欺或和其他不當方式執行或參與該活動，則一卡通公司或點數合作夥伴得自行決定不發放點數，或自用戶之iPASS MONEY帳戶中扣除全部或部分已發放之點數。如因一卡通公司處理錯誤、系統設備故障等原因致點數發放錯誤，則該已發放之點數將會自用戶之iPASS MONEY帳戶扣除。</li>
+                                    <li>若用戶使用點數事後折抵後，包含但不限於因用戶係以詐欺或和其他不當方式執行或參與活動或一卡通公司處理錯誤、系統設備故障而須自iPASS MONEY帳戶中扣除點數，致用戶有溢領金額之情形，一卡通公司將依該溢領紀錄自動由iPASS MONEY帳戶餘額中扣回溢領之金額。</li>
+                                </ol>
+                            </li>
+                            <li>使用iPASS MONEY帳戶轉帳(轉出)＋付款(即包含消費、生活繳費及乘車碼)每月限額共計 30 萬元。</li>
+                        </ol>
+                    </div>
                 </div>
             </section>
 
@@ -438,8 +445,8 @@
         <div class="fixedBtn">
             <ul>
                 <li>
-                    <a href="https://www.i-pass.com.tw/app/?action=securities" title="開戶" target="_blank"
-                        id="AccountBtn_F">
+                    <a href="https://nwww.ipasspay.com.tw/online/partner/auth?partnerCode=KGI" title="開戶" target="_blank"
+                        id="ip-open-fix">
                         <img src="images/open-account.svg?=v20260806" alt="開戶" id="FixedBtn_F01">
                     </a>
                 </li>
